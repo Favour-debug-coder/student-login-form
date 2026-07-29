@@ -1,0 +1,95 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+background-color: #abb2d877;
+font-family:"Outfit", sans-serif;
+}
+
+.card {
+    background-color: #f4f4f4;
+    width: 100%;
+    max-width: 400px;
+    margin:3rem auto;
+    padding: 2rem;
+    border-radius: 8px;
+}
+h1 {
+    font-style:normal;
+    font-size:1.5rem;
+    font-weight:bold;
+    margin-bottom: 1rem;
+    white-space: nowrap;
+}
+p {
+    margin-bottom: 15px;
+    color: gray;
+}
+
+label {
+   display: block;
+   padding-inline: 4px;
+   font-weight: bold;
+   font-size: 1rem;
+   margin-bottom: .5rem;
+}
+
+input {
+    width:100%;
+    padding:15px;
+    background-color: rgb(218, 231, 243);
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+}
+ input:focus {
+    outline: 2px solid rgba(5, 138, 5, 0.911);
+    outline-offset: 3px;
+ }
+
+ button {
+    width:100%;
+    padding:1rem;
+    border:none;
+     background-color: #019201e1;
+    color:white;
+    transition:.2s;
+    border-radius: .5rem;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    cursor: pointer;
+ }
+ 
+ button:focus{
+outline:2px solid green;
+outline-offset:3px;
+}
+
+button:hover{
+background:#017701;
+}
+
+
+
+ a:link {
+    text-decoration: none;
+    font-weight: bolder;
+    font-size: 1rem;
+    color: #0a8f0ae1;;
+ }
+
+ a:visited {
+    color:rgb(114, 48, 114);
+ }
+
+ a:hover{
+    color:#076807e1;
+ }  
+
+ a:focus {
+    outline:2px solid green
+ }
