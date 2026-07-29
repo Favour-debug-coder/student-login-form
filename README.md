@@ -11,8 +11,8 @@ This is a practice login form inspired by the Student Portal. I built this proje
 
 ### Links
 
-- Live Site URL: Coming soon
-- Repository URL:
+- Live Site URL:  https://favour-debug-coder.github.io/student-login-form/
+- Repository URL:https://github.com/Favour-debug-coder/student-login-form
 
 ## Built with
 
